@@ -1,0 +1,6 @@
+{
+  "name": "Seva",
+  "description": "Smart bike repair assistant for travelers. Offline-ready local database of trail repairs, forum guides, and map routing for field restoration powered by Django, Qwen-2.5 and Google Maps.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
